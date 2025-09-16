@@ -1,0 +1,58 @@
+/* Estilos para el contenedor principal */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #07071c;
+    color: #fcfcfc;
+    font-family: 'Inter', sans-serif;
+}
+.container-principal{
+    margin: 10px;
+    width: 95%;
+}
+
+.dashboard-container {
+  padding: 20px;
+  width: 100%;
+  background-color: #bfbfbf8b;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Diseño Flexbox para las tarjetas de resumen */
+.dashboard-summary {
+  display: flex;
+  gap: 20px; /* Espacio entre las tarjetas */
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between; /* Distribuye el espacio entre los elementos */
+}
+
+/* Diseño Grid para la sección de gráficas */
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Columnas responsivas */
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* Estilos de los elementos individuales del dashboard */
+.chart-item, .dashboard-table {
+  background-color: #07071c89;
+  height: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.dashboard-table{
+    width: 97%;
+}
+
+.dashboard-title{
+  font-size: 25px;
+}
+.chart-title {
+  margin-top: 0;
+}

@@ -1,0 +1,51 @@
+:root {
+    --background-color: #ffffff;
+    --text-color: #333333;
+    --primary-color: #007bff;
+    
+}
+
+.Menu {
+    top: 0;
+    left: 0;
+}
+
+.container-settings {
+    width: 98.8vw;
+    height: auto;
+
+}
+
+.settings-content {
+    margin: 20px;
+    color: #c5c2c9;
+    background-color: #0a07bb4d;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    height: auto;
+    padding: 20px;
+}
+
+.grid-container {
+    display: flex;
+    /* Esto es lo más importante */
+    gap: 20px;
+    padding: 20px;
+}
+
+
+
+.etiqueta {
+    font-size: 18px;
+    padding: 8%;
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.sin_rayado {
+    text-decoration: none;
+    color: #e9e6f7;
+}

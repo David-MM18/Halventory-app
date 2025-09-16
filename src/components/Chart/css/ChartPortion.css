@@ -1,0 +1,19 @@
+.chart-container {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Estilo para las rebanadas del gráfico */
+.donut-slice {
+  /* Hacemos que la animación de "crecimiento" sea desde el centro */
+  transform-origin: center center;
+  transform: scale(0);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+/* Estado animado */
+.donut-slice-animated {
+  transform: scale(1);
+  opacity: 1;
+}

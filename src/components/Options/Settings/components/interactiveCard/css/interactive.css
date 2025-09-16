@@ -1,0 +1,56 @@
+:root{
+    --mouse-x: ${mousePosition.x}px;
+    --mouse-y: ${mousePosition.y}px;
+}
+
+.colum-div {
+    flex: 1;
+    text-align: center;
+    position: relative; /* Esencial para posicionar el resplandor */
+    width: 350px;
+    height: 200px;
+    border-radius: 12px;
+    color: #fff;
+    font-family: sans-serif;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Oculta cualquier parte del resplandor fuera del div */
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    /* Borde y sombra */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+    transition: 0.5s;
+}
+.colum-div:hover{
+    transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.colum-div::before{
+    content: '';
+    position: absolute;
+    top: var(--mouse-y); /* Coordenadas dinámicas del ratón */
+    left: var(--mouse-x); /* Coordenadas dinámicas del ratón */
+    
+    transform: translate(-50%, -50%); /* Centra el resplandor en el cursor */
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.2), /* Color del resplandor */
+      transparent 70%
+    );
+    opacity: 0; /* Por defecto, el resplandor es invisible */
+    transition: opacity 0.5s ease;
+    pointer-events: none; /* Asegura que el resplandor no bloquee el ratón */
+}
+.colum-div:hover::before{
+    opacity: 1;
+}

@@ -1,0 +1,77 @@
+.container-header {
+  display: flex;
+  height: 70px;
+  width: auto;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center;          /* Ocupa toda la altura de la ventana */
+  background-color: #1764ff00;
+}
+.menu-container {
+   grid-template-columns: repeat(3, fr);
+  gap: 10px; /* Añade un espacio de 10px entre los botones */
+  padding: 10px;
+  margin-top: 20px;
+  position: relative;
+}
+
+.menu-button {
+  background-color: #9d9d9d49;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-left: 10px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.5s;
+}
+
+.menu-button.isOpen {
+  background-color: #8800ff;
+  transition: 0.5s;
+}
+
+.menu-button:hover {
+  background-color: #8800ff;
+  transition: 0.5s;
+}
+
+/* Estado inicial del menú: Oculto */
+.menu-list {
+  position: absolute;
+  top: 100%;
+  left: 28%;
+  list-style-type: none;
+  margin: 0;
+  margin-top: 10px;
+  padding: 0;
+  background-color: #9d9d9d49;
+  border-radius: 25px;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+  overflow: hidden; /* Esto es clave para que los ítems no se vean */
+  
+  /* Propiedades para la animación */
+  max-height: 0; /* Altura inicial en 0 para que esté colapsado */
+  opacity: 0;
+  transition: max-height 0.4s ease-out, opacity 0.4s ease-out; /* Transición para la animación */
+}
+
+/* Estado del menú cuando está abierto: Visible */
+.menu-list.open {
+  max-height: 200px; /* Un valor lo suficientemente grande para mostrar todo el menú */
+  opacity: 1;
+}
+
+.menu-item {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: 0.5s;
+}
+
+.menu-item:hover {
+  background-color: #f1f1f1;
+}
