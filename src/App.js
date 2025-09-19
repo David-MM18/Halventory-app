@@ -1,11 +1,13 @@
-
 import './App.css';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import React, { useState } from 'react';
 import Dashboard from './components/Dashboard/Dashboard.js';
 import './CSS/Register.css';
-import Setting from './components/Options/Settings/Setting.js';
-import Menu from './components/Menu/Menu.js';
+import Setting from './components/Options/Settings/Setting';
+import Menu from './components/Menu/Menu';
+import InicioVentas from './components/VentasView/Inicio';
+import PagoVentas from './components/VentasView/Pago';
+import FinalizarVenta from './components/VentasView/Finalizar';
 
 const DashboardView = () => {
   return (
@@ -168,6 +170,17 @@ const Global = () => {
           <Route path="/Register" element={<Register />} />
           <Route path="/Login" element={<Login />} />
           <Route path="/" element={<Setting />} />
+          <Route path='/acciones/venta'element={<InicioVentas />}/>
+          <Route path='/acciones/Pago'element={<PagoVentas />}/>
+          <Route path='/acciones/editar-venta' element={<PagoVentas />} />
+          <Route path='/acciones/inventario' element={<FinalizarVenta />} />
+          <Route path='/opciones/apariencia'/>
+          <Route path='/opciones/configDB'/>
+          <Route path='/opciones/preferencias'/>
+          <Route path='/consulta/informes'/>
+          <Route path='/consulta/clientes'/>
+          <Route path='/consulta/pagos'/>
+          <Route path='/consulta/actvidad'/>
           <Route path="/dashboard" element={<DashboardView />} />
         </Routes>
       </Router>

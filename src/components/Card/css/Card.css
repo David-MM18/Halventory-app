@@ -1,11 +1,22 @@
 .card {
   color: #ffffff;
-  background-color: #07071c85;
-  border-radius: 8px;
+  box-shadow:
+    /* Brillo superior interno */
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    /* Sombra inferior interna */
+    inset 0 -2px 0 rgba(0, 0, 0, 0.2),
+    /* Sombra externa */
+    0 10px 20px rgba(0, 0, 0, 0.3);
+
+  /* Gradiente para el brillo principal */
+  background-image: linear-gradient(to top,
+      rgba(255, 255, 255, 0.05),
+      rgba(255, 255, 255, 0.1));
   padding: 20px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: center;
-  flex: 1; /* Permite que la tarjeta crezca y se ajuste */
+  border-radius: 15px;
+  flex: 1;
+  /* Permite que la tarjeta crezca y se ajuste */
   min-width: 200px;
   transition: all 0.3s ease;
 }

@@ -1,23 +1,33 @@
 .container-header {
+  position: absolute;
+  top: 30%;
   display: flex;
-  height: 70px;
-  width: auto;
-  justify-content: center; /* Centra horizontalmente */
-  align-items: center;          /* Ocupa toda la altura de la ventana */
+  height: auto;
+  width: 100px;
+  justify-content: center;
+  /* Centra horizontalmente */
+  align-items: center;
+  /* Ocupa toda la altura de la ventana */
   background-color: #1764ff00;
 }
+
 .menu-container {
-   grid-template-columns: repeat(3, fr);
-  gap: 10px; /* Añade un espacio de 10px entre los botones */
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* Añade un espacio de 10px entre los botones */
   padding: 10px;
-  margin-top: 20px;
   position: relative;
 }
 
 .menu-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background-color: #9d9d9d49;
   color: white;
-  padding: 10px 20px;
+  padding: 15px 20px;
   border: none;
   margin-left: 10px;
   border-radius: 25px;
@@ -26,52 +36,107 @@
   transition: 0.5s;
 }
 
-.menu-button.isOpen {
-  background-color: #8800ff;
-  transition: 0.5s;
+.menu-button:hover {
+  background-color: #ffffffb8;
+  color: rgb(179, 47, 255);
 }
 
-.menu-button:hover {
-  background-color: #8800ff;
-  transition: 0.5s;
+.menu-button svg {
+  justify-content: center;
+}
+
+
+.menu-button.isOpen {
+  background-color: #ffffffac;
+  transition: fill 0.5s ease;
+}
+
+.menu-button.isOpen svg {
+  fill: #9821ff;
 }
 
 /* Estado inicial del menú: Oculto */
 .menu-list {
   position: absolute;
-  top: 100%;
-  left: 28%;
+  top: 22%;
+  background-color: #ffffff49;
+  backdrop-filter: blur(5px);
+  border-radius: 25px;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  left: 100%;
   list-style-type: none;
   margin: 0;
   margin-top: 10px;
-  padding: 0;
-  background-color: #9d9d9d49;
-  border-radius: 25px;
-  min-width: 160px;
-  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 10px;
   z-index: 1;
-  overflow: hidden; /* Esto es clave para que los ítems no se vean */
-  
+  overflow: hidden;
+  /* Esto es clave para que los ítems no se vean */
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
   /* Propiedades para la animación */
-  max-height: 0; /* Altura inicial en 0 para que esté colapsado */
+  max-height: 0;
+  /* Altura inicial en 0 para que esté colapsado */
   opacity: 0;
-  transition: max-height 0.4s ease-out, opacity 0.4s ease-out; /* Transición para la animación */
+  transition: max-height 0.4s ease-out, opacity 0.4s ease-out;
+  /* Transición para la animación */
 }
 
 /* Estado del menú cuando está abierto: Visible */
 .menu-list.open {
-  max-height: 200px; /* Un valor lo suficientemente grande para mostrar todo el menú */
+  max-height: 300px;
+  /* Un valor lo suficientemente grande para mostrar todo el menú */
   opacity: 1;
 }
 
 .menu-item {
-  color: black;
   padding: 12px 16px;
   text-decoration: none;
   display: block;
+  background-color: #9d9d9d49;
+  backdrop-filter: blur(5px);
+  border-radius: 25px;
+  min-width: 160px;
+  color: #ffffff;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
   transition: 0.5s;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .menu-item:hover {
-  background-color: #f1f1f1;
+  color: rgb(179, 47, 255);
+  background-color: #ffffffb8;
+}
+
+.menu-button svg {
+  transition: fill 0.5s ease;
+}
+
+/**
+  * Nueva clase para desplazar la segunda lista
+*/
+
+.desplazar-lista-2 {
+  top: 75%;
+}
+
+/**
+  * Nueva clase para el botón activo
+*/
+.active-link {
+  background-color: #8b1bf46d;
+  transition: fill 0.5s ease;
+}
+
+.menu-button.active-link:hover {
+  background-color: #8b1bf46d;
+  transition: fill 0.5s ease;
+}
+
+.active-link .svg-dash {
+  fill: #ffffff;
 }
