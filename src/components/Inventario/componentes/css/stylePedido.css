@@ -1,0 +1,36 @@
+/* FUERZA BRUTA PARA COLORES */
+.ventana-pedido-root input {
+    color: #1e293b !important; /* Gris casi negro */
+    background-color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+.ventana-pedido-root span, 
+.ventana-pedido-root div,
+.ventana-pedido-root td,
+.ventana-pedido-root th {
+    color: #1e293b !important;
+}
+
+/* LA BURBUJA */
+.dropdown-bubble {
+    background-color: #ffffff !important;
+    border: 2px solid #e2e8f0 !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.item-seleccionable {
+    color: #1e293b !important;
+    background-color: #ffffff !important;
+}
+
+.item-seleccionable:hover {
+    background-color: #f3f0ff !important;
+    color: #7c3aed !important;
+}
+
+/* Placeholder visible */
+input::placeholder {
+    color: #94a3b8 !important;
+}

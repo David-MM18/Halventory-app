@@ -1,0 +1,20 @@
+.busqueda-bar{
+    color: black;
+    border: 2px solid #d1d5db; /* Color de borde gris claro */
+    border-radius: 25px;
+}
+
+.busqueda-bar::placeholder {
+    color: gray;
+    font-style: italic;
+}
+
+.busqueda-bar:focus {
+    outline: none;
+    border-color: #a571f8; /* Cambia el color del borde al enfocar */
+    box-shadow: 0 0 5px rgba(248, 113, 113, 0.5); /* Añade una sombra suave */
+}
+
+.size-font-text{
+    font-size: 12px !important;
+}

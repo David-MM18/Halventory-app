@@ -1,19 +1,27 @@
 import React from "react";
 import { useLocation } from 'react-router-dom';
-import "./css/Pago.css";
+import { useNavigate } from 'react-router-dom';
+import "./css/Inicio.css";
 import Menu from "../Menu/Menu";
 import { GoSearch, GoSync, GoArrowRight } from 'react-icons/go';
 import { BsFill1CircleFill, BsFill2CircleFill, BsFill3CircleFill, BsDot } from 'react-icons/bs';
 
-export const PagoVentas = () => {
+export const EdicionVentas = () => {
 
     const location = useLocation();
 
     // Puedes definir las rutas de cada paso aquí para mayor claridad
-    const paso1Path = '/acciones/venta';
-    const paso2Path = '/acciones/Pago';
-    const paso3Path = '/ventas/Finalizado';
+    const paso1Path = '/acciones/editar-venta';
 
+    const navigate = useNavigate();
+
+    const handleButtonClick = () => {
+        // 2. Realiza tu acción aquí
+        alert('Realizando una acción... ¡Los datos han sido guardados!');
+
+        // 3. Redirecciona a otra ruta después de la acción
+        navigate('/acciones/pago');
+    };
     return (
 
         <div>
@@ -27,14 +35,14 @@ export const PagoVentas = () => {
                             <BsFill1CircleFill size={12} />
                             <BsDot />
                         </div>
-                        
-                        <div className={location.pathname === paso2Path ? "active-step" : ""}>
+
+                        <div >
                             <BsDot />
                             <BsDot />
                             <BsFill2CircleFill size={12} />
                         </div>
-                        
-                        <div className={location.pathname === paso3Path ? "active-step" : ""}>
+
+                        <div>
                             <BsDot />
                             <BsDot />
                             <BsFill3CircleFill size={12} />
@@ -88,7 +96,7 @@ export const PagoVentas = () => {
 
                             </div>
 
-                            <button className="btn-alt-2"> Continuar <GoArrowRight size={20} /></button>
+                            <button onClick={handleButtonClick} className="btn-alt-2"> Continuar <GoArrowRight size={20} /></button>
                         </div>
                     </div>
 
@@ -98,4 +106,4 @@ export const PagoVentas = () => {
     );
 };
 
-export default PagoVentas;
+export default EdicionVentas;

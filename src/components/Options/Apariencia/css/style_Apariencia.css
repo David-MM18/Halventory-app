@@ -1,0 +1,99 @@
+/* Variables y Colores Base */
+:root {
+    --accent-color: $ {
+        accentColor
+    }
+
+    ;
+}
+
+.bg-accent-color {
+    background-color: var(--accent-color);
+}
+
+.text-accent-color {
+    color: var(--accent-color);
+}
+
+/* Estilos de Fondo para Gestión */
+.bg-app-light {
+    background-color: #f4f6f9;
+}
+
+/* Gris muy claro, típico de dashboards */
+.dark .bg-app-dark {
+    background-color: #0d141e;
+}
+
+/* Azul marino oscuro */
+
+/* Contenedores Principales (Tarjetas) */
+.bg-card-light {
+    background-color: #ffffff;
+}
+
+.dark .bg-card-dark {
+    background-color: #1a222c;
+}
+
+/* Sombras suaves para secciones */
+.card-shadow {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+}
+
+.dark .card-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+/* Modo Compacto para Densidad de Datos */
+.compact-mode .text-base {
+    font-size: 0.9375rem;
+}
+
+.compact-mode .text-sm {
+    font-size: 0.8125rem;
+}
+
+.compact-mode .py-3 {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+/* Alto Contraste */
+.high-contrast .bg-app-light,
+.high-contrast .bg-card-light {
+    background-color: #000 !important;
+}
+
+.high-contrast .bg-card-light {
+    color: #fff !important;
+    border: 1px solid #fff !important;
+}
+
+.high-contrast h1,
+.high-contrast h2,
+.high-contrast span,
+.high-contrast button,
+.high-contrast select,
+.high-contrast p {
+    color: #fff !important;
+}
+
+
+.texto-color {
+    color: black;
+}
+
+.bloque-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.bloque-contenido-opciones {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+}

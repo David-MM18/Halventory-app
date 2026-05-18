@@ -1,0 +1,76 @@
+/* Asegúrate de que este CSS se carga DESPUÉS de los estilos por defecto de Recharts */
+.principal {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    box-shadow:
+        /* Brillo superior interno */
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        /* Sombra inferior interna */
+        inset 0 -2px 0 rgba(0, 0, 0, 0.2),
+        /* Sombra externa */
+        0 10px 20px rgba(0, 0, 0, 0.3);
+
+    /* Gradiente para el brillo principal */
+    background-color: #6B47C3;
+    border-radius: 15px;
+    padding: 10px;
+    height: auto;
+}
+
+.container-title-label {
+    width: 15%;
+    position: absolute;
+    top: 6%;
+    left: 11%;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.sub-title-label {
+    font-size: medium;
+    justify-content: center;
+}
+
+/* 1. Contenedor principal del Tooltip */
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+    /* 🛑 Hacemos el contenedor invisible */
+    background-color: rgba(255, 255, 255, 0.659) !important;
+    border-color: #383838 !important;
+    box-shadow:
+        /* Brillo superior interno */
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        /* Sombra inferior interna */
+        inset 0 -2px 0 rgba(0, 0, 0, 0.2),
+        /* Sombra externa */
+        0 10px 20px rgba(0, 0, 0, 0.3) !important;
+    /* Quitamos la sombra flotante */
+    border-radius: 10px !important;
+    /* Quitamos bordes redondeados */
+    padding: 10px !important;
+
+}
+
+/* 2. Estilo para el contenido del Tooltip (texto) */
+.recharts-tooltip-item,
+.recharts-tooltip-label {
+    /* Hacemos el texto blanco para contraste */
+    color: #383838 !important;
+    /* Aseguramos que el fondo del texto en sí sea transparente */
+    background-color: transparent !important;
+    font-weight: bold !important;
+    /* El texto se verá mejor */
+}
+
+/* 3. Ajuste para la etiqueta (mes) */
+.recharts-tooltip-label {
+    font-size: 14px !important;
+    margin-bottom: 3px !important;
+}
+
+/* 4. Ajuste para el valor */
+.recharts-tooltip-item-list {
+    padding: 0 !important;
+    list-style-type: none !important;
+    /* Quitamos cualquier viñeta */
+}

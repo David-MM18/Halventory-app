@@ -1,0 +1,131 @@
+/* Contenedor Principal del Componente */
+.Inicio-group-col {
+    width: 100%;
+    display: block;
+    margin-top: 10px;
+}
+
+.container-cliente {
+    position: relative;
+    width: 100%; /* Cambiado de 25% a 100% para ocupar el ancho del padre */
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: "Poppins", sans-serif;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Estado: Buscando / No seleccionado */
+.container-cliente.no-selected {
+    background-color: rgba(255, 255, 255, 1); 
+    border: 1px solid #e2e8f0;
+}
+
+/* Barra de Búsqueda */
+.container-search-cliente {
+    display: flex;
+    gap: 10px;
+    padding: 5px 15px;
+    border-radius: 12px;
+    align-items: center;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.input-search-cliente {
+    flex-grow: 1;
+    padding: 10px 0;
+    border: none;
+    background-color: transparent;
+    color: #000000; /* Texto negro al escribir */
+    font-size: 16px;
+    outline: none;
+}
+
+/* Lista de Resultados */
+.bordes-style-resultados {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    margin: 10px 0;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #f1f5f9;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.bordes-style-resultados:hover {
+    background-color: #f1f5f9;
+    border-color: #6B47C3;
+}
+
+.bordes-style-resultados span {
+    color: #000000 !important; /* Nombre del cliente en negro puro */
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Estado: Cliente Seleccionado */
+.container-cliente.is-selected {
+    background-color: #f3f0ff;
+    border-left: 6px solid #6B47C3;
+    padding: 25px;
+}
+
+.h3-alt {
+    color: #1a1a1a;
+    font-weight: 800;
+    margin: 0;
+}
+
+.p-alt {
+    color: #4b5563;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Botón de Sincronización / Volver */
+.btn-alt-1 {
+    background-color: #6B47C3 !important;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 10px; /* Separación del texto */
+    transition: transform 0.2s ease;
+}
+
+.btn-alt-1:hover {
+    transform: rotate(180deg);
+    background-color: #5a36a8 !important;
+}
+
+/* Botón Registrar Nuevo */
+.btn-register-client {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: #6B47C3;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+}

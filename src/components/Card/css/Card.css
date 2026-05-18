@@ -9,21 +9,92 @@
     0 10px 20px rgba(0, 0, 0, 0.3);
 
   /* Gradiente para el brillo principal */
-  background-image: linear-gradient(to top,
-      rgba(255, 255, 255, 0.05),
-      rgba(255, 255, 255, 0.1));
+  background-color: #6B47C3;
   padding: 20px;
   text-align: center;
   border-radius: 15px;
-  flex: 1;
   /* Permite que la tarjeta crezca y se ajuste */
   min-width: 200px;
+  min-height: 100px;
   transition: all 0.3s ease;
 }
 
 .card:hover {
-  background-color: #5b1a9f;
+  background-color: #7851D6;
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
   transform: translateY(-5px);
   transition: all 0.3s ease;
+}
+
+.cardventas-div{
+  margin: 0;
+  padding: 0 !important;
+  min-width: 240px;
+  background-color: #F06292;
+}
+.cardventas-div:hover {
+  background-color: #F06292;
+  box-shadow:
+    /* Brillo superior interno */
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    /* Sombra inferior interna */
+    inset 0 -2px 0 rgba(0, 0, 0, 0.2),
+    /* Sombra externa */
+    0 10px 20px rgba(0, 0, 0, 0.3);
+  transform: translateY(-0px);
+  transition: all 0.3s ease;
+}
+.container-card-ventas{
+  background-color: #F480AB;
+  box-shadow:
+    /* Brillo superior interno */
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    /* Sombra inferior interna */
+    inset 0 -2px 0 rgba(0, 0, 0, 0.2),
+    /* Sombra externa */
+    0 10px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  height: 100px;
+}
+
+.categoria-content{
+  background-color: #6B47C3;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container-card-categoria{
+  background-color: #7851D6;
+  width: 100%;
+}
+
+.categoria-content:hover {
+  background-color: #6B47C3;
+  box-shadow:
+    /* Brillo superior interno */
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    /* Sombra inferior interna */
+    inset 0 -2px 0 rgba(0, 0, 0, 0.2),
+    /* Sombra externa */
+    0 10px 20px rgba(0, 0, 0, 0.3);
+  transform: translateY(-0px);
+  transition: all 0.3s ease;
+}
+
+
+.center-value-p{
+  position: relative;
+  margin-top: -10px;
+  /* Opcional: Estilos para que se vea bien en el centro */
+  font-size: 1em; /* Un poco más grande */
+  font-weight: bold;
+  text-align: center;
+  /* Asegúrate de que el texto no se rompa */
+  width: 100px; /* Ajusta este ancho según tu contenido */
+  z-index: 0;
 }

@@ -1,30 +1,21 @@
-
-.contenedor-principal{
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.contenedor-principal-login{
+    display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.container {
-    position: absolute;
-    left: 50% ;
-    transform: translateX(-50%);
-    width: 400px;
+.container-login {
+    position: relative;
     margin-top: 5%;
+    width: 400px;
     padding: 20px;
     border: 1px solid #ccc;
     border-radius: 15px;
     background-color: #09090968;
-}
-
-.pot-top {
-    position: absolute;
-    width: 200px;
-    height: 50px;
-    left: 50%;
-    padding-top: 5px; 
-    top: 55%;
-    z-index: 1;
 }
 
 .a-toping {
@@ -40,7 +31,9 @@
     text-align: center;
     color: #ffffff;
 }
-
+.edit-h1-size {
+    font-size: 2rem;
+}
 .form-group {
     margin-bottom: 15px;
 }
@@ -69,9 +62,7 @@
 .form-control:focus {
     outline: none;
     border-color: #4a008a;
-    /* Color de borde al enfocar */
     box-shadow: 0 0 10px #4a008a;
-    /* Sombra de realce */
 }
 
 .button-submit {
@@ -90,6 +81,10 @@
     background-color: #4f0094;
 }
 
+/* ------------------------------------------------ */
+/* --- OPTIMIZACIÓN DE FIGURAS Y ANIMACIONES --- */
+/* ------------------------------------------------ */
+
 .container-figure {
     position: absolute;
     z-index: -1;
@@ -97,9 +92,10 @@
     left: 20%;
     right: 0;
     bottom: 0;
-    filter: blur(10px);
-
+    /* 🛑 ELIMINADO: filter: blur(5px); */
     padding: 20px;
+    /* will-change solo para transform */
+    will-change: transform; 
 }
 
 .triangle {
@@ -108,10 +104,12 @@
     border-left: 50px solid transparent;
     border-right: 50px solid transparent;
     border-bottom: 100px solid #3b82f6;
-    /* bg-blue-500 */
-    transition: transform 1s ease-in-out;
     transform-origin: 50% 50%;
-    animation: animate-I 50s linear infinite;
+    /* Aumento de duración */
+    animation: animate-I 80s linear infinite;
+    will-change: transform;
+    /* Hack para forzar la capa de GPU */
+    transform: translateZ(0); 
 }
 
 .figure-cuadrado {
@@ -124,15 +122,13 @@
 .cuadrado {
     width: 100px;
     height: 100px;
-    border-top: 20px solid #3b82f6;
-    /* bg-blue-500 */
-    border-left: 20px solid #3b82f6;
-    border-right: 20px solid #3b82f6;
-    border-bottom: 20px solid #3b82f6;
-    /* bg-blue-500 */
-    transition: transform 1s ease-in-out;
+    border: 20px solid #3b82f6;
     transform-origin: 50% 50%;
-    animation: animate-R 20s linear infinite;
+    /* Aumento de duración */
+    animation: animate-R 40s linear infinite;
+    will-change: transform;
+    /* Hack para forzar la capa de GPU */
+    transform: translateZ(0); 
 }
 
 .figure-circle {
@@ -142,7 +138,7 @@
     left: 80%;
     right: 0;
     bottom: 0;
-    filter: blur(10px);
+    /* 🛑 ELIMINADO: filter: blur(5px); */
 }
 
 .figure-circle-2 {
@@ -152,29 +148,29 @@
     left: 5%;
     right: 0;
     bottom: 0;
-    filter: blur(10px);
+    /* 🛑 ELIMINADO: filter: blur(5px); */
 }
 
 .circle {
     width: 100px;
     height: 100px;
-    /* Se usa un degradado radial para crear el efecto de esfera */
     background: radial-gradient(circle at 70% 30%, #4dd0e1, #009688);
     border-radius: 50%;
-    /* Esto es lo que lo convierte en un círculo */
-    transition: transform 1.5s ease-in-out;
-    /* Se añade una sombra para darle profundidad */
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-    animation: up-down 10s infinite;
+    /* Aumento de duración */
+    
+    will-change: transform;
+    /* Hack para forzar la capa de GPU */
+    transform: translateZ(0); 
 }
 
-@keyframes up-down {
+/* --- KEYFRAMES --- */
 
+@keyframes up-down {
     0%,
     100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-30px);
     }
@@ -184,7 +180,6 @@
     from {
         transform: rotate(360deg);
     }
-
     to {
         transform: rotate(0deg);
     }
@@ -194,7 +189,6 @@
     from {
         transform: rotate(0deg);
     }
-
     to {
         transform: rotate(360deg);
     }

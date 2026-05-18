@@ -1,0 +1,133 @@
+/* Reset para control total de medidas */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1a1a1a; /* Fondo oscuro para resaltar el efecto glass */
+    color: white;
+}
+
+/* Contenedor principal: Distribución en columnas */
+.container-div-visual-general {
+    display: flex;
+    flex-direction: row; /* Fuerza el lado a lado */
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 20px;
+    width: 100vw;
+    height: 100vh;
+    overflow-x: auto; /* Scroll horizontal si la pantalla es muy pequeña */
+}
+
+/* Columna 1: Menú (Ancho fijo) */
+.container-menu {
+    flex: 0 0 80px; /* No crece ni encoge, 80px de ancho */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Columna 2: Visual de Proveedores (Ancho Flexible) */
+.container-visual-proveedores {
+    flex: 1; /* Ocupa el espacio central */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 300px;
+}
+
+/* Columna 3: Acciones (Ancho fijo lateral) */
+.seccion-1 {
+    flex: 0 0 300px; /* Ancho fijo para las acciones del proveedor */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Estilo de la Card de Acciones */
+.Acciones_proveedor {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+    background-color: #F06292;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Líneas de acción alineadas lado a lado internamente */
+.linea-accion-proveedor {
+    display: flex;
+    flex-direction: row; /* Checkbox al lado del texto */
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Botones con Liquid Glass */
+.btn-analizar, .btn-ver-lista {
+    width: 100%;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-analizar {
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    box-shadow: inset 0 1px 1px rgba(255,255,255,0.2), 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.btn-ver-lista {
+    padding: 12px;
+    background-color: #6B47C3;
+    color: white;
+    box-shadow: 0 5px 15px rgba(107, 71, 195, 0.4);
+}
+
+/* Checkbox circular y estético */
+.custom-checkbox {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    background: transparent;
+}
+
+.custom-checkbox:checked {
+    background-color: white;
+}
+
+.custom-checkbox:checked::after {
+    content: '✓';
+    color: #F06292;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Responsivo: Si la pantalla es muy pequeña, permitimos el ajuste */
+@media (max-width: 900px) {
+    .container-div-visual-general {
+        flex-wrap: nowrap; 
+        overflow-x: scroll; /* Mantiene el lado a lado con scroll manual */
+    }
+}

@@ -1,0 +1,277 @@
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.contenedor-principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    position: relative;
+    width: 400px;
+    margin-top: 1%;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    background-color: #09090968;
+}
+
+.container-bottom {
+    margin-top: 1%;
+}
+
+.a-toping {
+    color: #ffffff;
+}
+
+.a-toping:hover{
+    color: #d4abf8;
+    transition: 0.4s;
+}
+
+.center-p {
+    text-align: center;
+    color: #ffffff;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    position: relative; /* Esencial para el posicionamiento del dropdown */
+}
+
+.center-L {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.form-control {
+    width: 95%;
+    padding: 8px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    color: beige;
+    background-color: #ffffff00;
+    transition: 0.4s;
+}
+
+/* 🛑 ESTILOS DEL SELECT PERSONALIZADO (Trigger) */
+.custom-select-container {
+    position: relative;
+}
+.custom-select-trigger {
+    width: 95%;
+    padding: 8px;
+    border: 2px solid #ccc;
+    border-radius: 12px; /* Redondo */
+    color: white; 
+    background-color: #09090900; /* Transparente */
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.4s ease-in-out;
+}
+
+.custom-select-trigger:hover {
+    border: 2px solid #8c42cd;
+    box-shadow: 0 4px 8px rgba(125, 25, 212, 0.2);
+}
+
+.custom-select-trigger:focus {
+    outline: none;
+    border-color: #4a008a;
+    box-shadow: 0 0 10px #4a008a;
+}
+
+.select-arrow {
+    transition: transform 0.3s ease-in-out;
+}
+
+.select-arrow.rotate-180 {
+    transform: rotate(180deg);
+}
+
+.placeholder-style {
+    color: #ccc; 
+}
+
+/* 🛑 ESTILOS DE LAS OPCIONES PERSONALIZADAS (Despliegue suave, Redondo y Transparente) */
+.custom-options-list {
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    width: 95%;
+    max-height: 0; /* Altura inicial cero para la animación */
+    overflow-y: auto; 
+    list-style: none;
+    padding: 0;
+    margin-top: 5px;
+    z-index: 10;
+    background-color: #1a1a1a50; /* Fondo semi-transparente para la lista */
+    backdrop-filter: blur(5px); /* Efecto de cristal para la transparencia */
+    border: 1px solid #4a008a;
+    border-radius: 15px; /* Bordes de la caja de despliegue */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s; /* Animación de despliegue suave (curva cúbica) */
+    opacity: 0;
+}
+
+.custom-options-list.is-open {
+    max-height: 200px; /* Altura máxima para mostrar las opciones */
+    opacity: 1;
+}
+
+.custom-option {
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+    border-radius: 9999px; /* Opciones Redondas */
+    margin: 5px 10px; 
+    transition: background-color 0.2s, box-shadow 0.2s;
+    background-color: transparent; /* Opciones transparentes */
+}
+
+.custom-option:hover {
+    background-color: #8c42cd;
+    box-shadow: 0 0 5px #d4abf8;
+}
+
+.custom-option.selected {
+    background-color: #7800e1;
+    font-weight: bold;
+}
+
+
+/* Estilos de inputs normales (sin cambios) */
+.form-control:hover {
+    border: 2px solid #8c42cd;
+    box-shadow: 0 4px 8px rgba(125, 25, 212, 0.2);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #4a008a;
+    box-shadow: 0 0 10px #4a008a;
+}
+
+.button-submit {
+    width: 100%;
+    padding: 10px;
+    background-color: #7800e1;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.button-submit:hover {
+    transition: 0.5s;
+    background-color: #4f0094;
+}
+
+/* Figuras de fondo (sin cambios) */
+.container-figure {
+    position: absolute;
+    z-index: -1;
+    top: 35%;
+    left: 20%;
+    right: 0;
+    bottom: 0;
+    filter: blur(10px);
+
+    padding: 20px;
+}
+
+.triangle {
+    width: 0;
+    height: 50px;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 100px solid #3b82f6;
+    transition: transform 1s ease-in-out;
+    transform-origin: 50% 50%;
+    animation: animate-I 50s linear infinite;
+}
+
+.figure-cuadrado {
+    top: 5%;
+    left: 60%;
+    right: 0;
+    bottom: 0;
+}
+
+.cuadrado {
+    width: 100px;
+    height: 100px;
+    border: 20px solid #3b82f6;
+    transition: transform 1s ease-in-out;
+    transform-origin: 50% 50%;
+    animation: animate-R 20s linear infinite;
+}
+
+.figure-circle {
+    position: absolute;
+    z-index: -1;
+    top: 70%;
+    left: 80%;
+    right: 0;
+    bottom: 0;
+    filter: blur(10px);
+}
+
+.figure-circle-2 {
+    position: absolute;
+    z-index: -1;
+    top: 5%;
+    left: 5%;
+    right: 0;
+    bottom: 0;
+    filter: blur(10px);
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle at 70% 30%, #4dd0e1, #009688);
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    animation: up-down 10s infinite;
+}
+
+@keyframes up-down {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-30px);
+    }
+}
+
+@keyframes animate-I {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes animate-R {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
